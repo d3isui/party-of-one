@@ -1,5 +1,8 @@
 # Third-party content
 
+The MIT licence in `LICENSE` covers the program code only. The game content and
+fonts bundled with it are under their own licences, listed here.
+
 ## Game rules: System Reference Document 5.1
 
 This work includes material taken from the System Reference Document 5.1
