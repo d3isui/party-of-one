@@ -519,7 +519,7 @@ class LLMClient:
             out["tools"] = bool(final and any(tc.name == "roll_dice" for tc in final.tool_calls))
             out["detail"] = ("Connected. Tool calling works." if out["tools"] else
                              "Connected, but the model answered in text instead of calling the tool. "
-                             "Pick a model with tool-calling support (see README).")
+                             "Pick a model with tool-calling support (see GUIDE.md).")
         except LLMError as e:
             out["detail"] = str(e)
         return out

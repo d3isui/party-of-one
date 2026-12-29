@@ -130,7 +130,7 @@ async def install(rep: Reporter, vendor: str) -> None:
                            "raise SystemExit(0 if ok else 3)"], rep, cwd=root, env=clean_env())
         except SetupError:
             rep.warn("PyTorch installed, but it can't see the graphics card, so painting would run on the "
-                     "CPU and be very slow. See Troubleshooting in the README.")
+                     "CPU and be very slow. See Troubleshooting in GUIDE.md.")
     for folder, name, label in MODELS:
         rep.say(f"Downloading {label}")
         await download(f"{HF}/{folder}/{name}", model_path(folder, name), rep)

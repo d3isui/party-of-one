@@ -153,7 +153,7 @@ async def install(rep: Reporter, vendor: str) -> None:
         state_file().write_text(json.dumps({"card": ok}), encoding="utf-8")
         if not ok:
             rep.warn("The voice engine is installed, but its PyTorch can't see the graphics card, so every line would take "
-                     "minutes. See Troubleshooting in the README; the quick voices work in the meantime.")
+                     "minutes. See Troubleshooting in GUIDE.md; the quick voices work in the meantime.")
     for kind, (repo, label) in MODELS.items():
         if not (model_dir(kind) / ".complete").is_file():
             await snapshot(repo, model_dir(kind), rep, label)
