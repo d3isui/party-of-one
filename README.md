@@ -57,7 +57,7 @@ or graphics card needed.
 | | |
 | --- | --- |
 | **System** | Linux. On Arch and CachyOS the script installs what's missing; on other distributions it tells you what to install. |
-| **Graphics card** | Built for 24 GB of video memory. Setup picks a smaller model for smaller cards, but that is less tested. |
+| **Graphics card** | Built for 24 GB of video memory. Setup picks a smaller model for smaller cards, but nobody has tried one yet. |
 | **Disk** | About 50 GB for the model, painter and quick voices on a 24 GB card. The optional extras add more. |
 
 You can bring your own model: any OpenAI-compatible server that supports tool
